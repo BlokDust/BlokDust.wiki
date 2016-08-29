@@ -65,6 +65,7 @@ Harmonic Distortion, used sometimes in modular synthesis. Instead of simply clip
 ### ROVER
 An experimental smart effect which looks up all editable numeric parameters in it’s audio chain and starts to procedurally evolve them over time, like having a robot automatically mess with all the effect sliders, leaving you free to do other stuff. Rate and Depth options.
 
-
+### COMPRESSOR
+Dynamic Compressor block useful for boosting drums and voices.
 
 
