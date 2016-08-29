@@ -68,4 +68,6 @@ An experimental smart effect which looks up all editable numeric parameters in i
 ### COMPRESSOR
 Dynamic Compressor block useful for boosting drums and voices.
 
+### PANNER / BALANCE
+A L/R panner block.
 
