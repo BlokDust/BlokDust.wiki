@@ -1,6 +1,9 @@
 ### AUTOFILTER / FILTERMOD
 Use Tone’s AutoFilter class (basically LFO controlled Filter)
 
+### FILTER ENVELOPE
+Filter with a graph controlled cutoff frequency. It's a triggered effect, Sources would make a triggerAttack() call on any connected triggered effects.
+
 ### PITCHMOD
 Use the PitchShifter and apply selectable modes of randomisation or arpeggiation over time with given rate.
 
